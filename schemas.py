@@ -1,12 +1,15 @@
 from typing import List
 from pydantic import BaseModel, Field
 
+
 class Reflection(BaseModel):
     missing: str = Field(description="Critique of what is missing.")
-    superfluous:str = Field(description="Critique of what is superfluous.")
+    superfluous: str = Field(description="Critique of what is superfluous.")
 
 
-class AnswerQuestion(BaseModel): # Args is BaseModel. It means that it is going to inherit from BaseModel class and has everything it has
+class AnswerQuestion(
+    BaseModel
+):  # Args is BaseModel. It means that it is going to inherit from BaseModel class and has everything it has
     """Answer the question."""
 
     answer: str = Field(description="~250 word detailed answer to the question.")
@@ -16,7 +19,9 @@ class AnswerQuestion(BaseModel): # Args is BaseModel. It means that it is going 
     )
 
 
-class ReviseAnswer(AnswerQuestion): # Args is AnswerQuestion. It means that it is going to inherit from AnswerQuestion class and has everything it has
+class ReviseAnswer(
+    AnswerQuestion
+):  # Args is AnswerQuestion. It means that it is going to inherit from AnswerQuestion class and has everything it has
     """Revise your original answer to your question."""
 
     references: List[str] = Field(
