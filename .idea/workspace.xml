@@ -2,18 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="d959343e-a648-422c-baba-6a53ca3fc340" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/graph/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/graph/chains/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/graph/chains/tests/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/graph/chains/tests/test_chains.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/graph/consts.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/graph/graph.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/graph/nodes/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/graph/state.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ingestion.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/graph/state.py" beforeDir="false" afterPath="$PROJECT_DIR$/graph/state.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ingestion.py" beforeDir="false" afterPath="$PROJECT_DIR$/ingestion.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,6 +29,7 @@
     "Python tests.pytest in langgrph-course2.executor": "Run",
     "Python tests.pytest in pytest . -s -v.executor": "Run",
     "Python tests.pytest.executor": "Run",
+    "Python.ingestion.executor": "Run",
     "Python.main.executor": "Run",
     "git-widget-placeholder": "project/agentic-RAG",
     "settings.editor.selected.configurable": "PyConsoleConfigurable.Python Console"
