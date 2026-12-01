@@ -2,15 +2,30 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="d959343e-a648-422c-baba-6a53ca3fc340" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/langgrph-course2.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graph/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graph/chains/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graph/chains/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graph/chains/tests/test_chains.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graph/consts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graph/graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graph/nodes/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graph/state.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ingestion.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -18,9 +33,46 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "project/agentic-RAG"
+    "Python tests.pytest in . -s -v.executor": "Run",
+    "Python tests.pytest in langchain-course2.executor": "Run",
+    "Python tests.pytest in langgrph-course2.executor": "Run",
+    "Python tests.pytest in pytest . -s -v.executor": "Run",
+    "Python tests.pytest.executor": "Run",
+    "Python.main.executor": "Run",
+    "git-widget-placeholder": "project/agentic-RAG",
+    "settings.editor.selected.configurable": "PyConsoleConfigurable.Python Console"
   }
 }]]></component>
+  <component name="PyConsoleOptionsProvider">
+    <option name="myPythonConsoleState">
+      <console-settings module-name="langgrph-course2" is-module-sdk="true">
+        <option name="myUseModuleSdk" value="true" />
+        <option name="myModuleName" value="langgrph-course2" />
+      </console-settings>
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="pytest" type="tests" factoryName="py.test">
+      <module name="langgrph-course2" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="uv (langgrph-course2)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;. -s -v&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="TaskManager">
     <servers />
   </component>
