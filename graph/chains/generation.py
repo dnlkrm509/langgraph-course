@@ -1,8 +1,19 @@
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_openai import ChatOpenAI
+from langchain.chat_models import init_chat_model
 
-llm = ChatOpenAI(model="gpt-6.2-sol")
+
+# For development and testing use free tier or ollama llms
+# Because it can use too mach tokens and consumes your credits,
+# this project uses £1 of my openai credits everytime I run tests
+
+MODEL = "qwen3:8b" # ollama
+# MODEL = "gemini-3.8-flash" # google-genai
+# MODEL = "gpt-6.2-sol" # openai
+# MODEL = "openai/gpt-oss-120b" # groq
+
+llm = init_chat_model(model=MODEL, model_provider="ollama")
 
 # The RAG prompt from the LangChain Prompt Hub (rlm/rag-prompt), pasted as plain text.
 prompt = ChatPromptTemplate.from_messages(
