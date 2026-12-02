@@ -2,12 +2,14 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="d959343e-a648-422c-baba-6a53ca3fc340" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/graph/chains/generation.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.chroma/30b3af62-3af5-4cb0-bdd8-ca9ecf72b9c0/data_level0.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.chroma/30b3af62-3af5-4cb0-bdd8-ca9ecf72b9c0/data_level0.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.chroma/30b3af62-3af5-4cb0-bdd8-ca9ecf72b9c0/length.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.chroma/30b3af62-3af5-4cb0-bdd8-ca9ecf72b9c0/length.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.chroma/chroma.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/.chroma/chroma.sqlite3" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/graph/chains/tests/test_chains.py" beforeDir="false" afterPath="$PROJECT_DIR$/graph/chains/tests/test_chains.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/graph/consts.py" beforeDir="false" afterPath="$PROJECT_DIR$/graph/consts.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/graph/graph.py" beforeDir="false" afterPath="$PROJECT_DIR$/graph/graph.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/graph/nodes/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/graph/nodes/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
